@@ -15,7 +15,7 @@ load_dotenv()
 API_KEY = os.getenv("API_KEY")
 genai.configure(api_key=API_KEY)
 
-st.title("GenAI common project - 2: RAG based chat bot")
+st.title("Generative AI ChatBot with RAG")
 st.sidebar.title("About")
 
 uploaded_files = st.file_uploader(
