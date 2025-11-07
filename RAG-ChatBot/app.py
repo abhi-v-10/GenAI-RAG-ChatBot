@@ -16,7 +16,6 @@ API_KEY = os.getenv("API_KEY")
 genai.configure(api_key=API_KEY)
 
 st.title("Generative AI ChatBot with RAG")
-st.sidebar.title("About")
 
 uploaded_files = st.file_uploader(
     label="Upload PDF files",
